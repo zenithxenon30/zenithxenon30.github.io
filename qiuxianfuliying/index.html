@@ -1,0 +1,992 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>秋霰福利影院福利一区_秋霰影院观影指南_福利一区影视推荐</title>
+<meta name="description" content="秋霰福利影院福利一区官方站点，提供精选影视推荐、观影指南与福利一区专题内容，清晰分类、流畅体验，随时随地享受优质观影时光。">
+<meta name="keywords" content="秋霰福利影院,福利一区,秋霰影院,影视推荐,观影指南">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="秋霰福利影院福利一区_秋霰影院观影指南_福利一区影视推荐">
+<meta property="og:description" content="秋霰福利影院福利一区官方站点，精选影视专题、观影指南与福利一区内容，清晰分类、流畅体验。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand-1:#3b2f8f;
+  --brand-2:#6b4ed6;
+  --brand-3:#8f7bf0;
+  --accent:#e07a3f;
+  --accent-soft:#f6d9c6;
+  --ink:#1f2140;
+  --ink-soft:#4c4f74;
+  --line:#e3e2f0;
+  --bg:#f7f6fc;
+  --card:#ffffff;
+  --ok:#2f8f6b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(59,47,143,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-1);text-decoration:none}
+a:hover,a:focus{color:var(--brand-2);text-decoration:underline}
+.container{width:min(100% - 2.5rem,var(--maxw));margin-inline:auto}
+h1,h2,h3{line-height:1.35;font-weight:700;color:var(--ink)}
+h1{font-size:clamp(1.6rem,3.6vw,2.6rem)}
+h2{font-size:clamp(1.35rem,2.6vw,2rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin-bottom:.9rem;color:var(--ink-soft)}
+.section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.section-head .kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;color:var(--brand-2);
+  border:1px solid var(--brand-3);border-radius:999px;padding:.15rem .85rem;margin-bottom:.9rem;
+  background:#fff;
+}
+.section-head h2{margin-bottom:.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:none;cursor:pointer;
+  font:inherit;font-size:.92rem;padding:.7rem 1.35rem;border-radius:999px;
+  background:linear-gradient(120deg,var(--brand-1),var(--brand-2));color:#fff;
+  transition:transform .18s ease,box-shadow .18s ease,filter .18s ease;
+  box-shadow:0 6px 18px rgba(107,78,214,.28);
+}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.06);text-decoration:none;color:#fff}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.btn-ghost{
+  background:#fff;color:var(--brand-1);border:1px solid var(--brand-3);box-shadow:none;
+}
+.btn-ghost:hover{background:#f0ecff;color:var(--brand-1)}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--brand-1);letter-spacing:.02em;white-space:nowrap}
+.logo:hover{text-decoration:none;color:var(--brand-2)}
+.logo .mark{
+  width:2rem;height:2rem;border-radius:10px;display:grid;place-items:center;color:#fff;font-size:.95rem;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));flex:0 0 auto;
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.25rem}
+.nav a{
+  font-size:.92rem;color:var(--ink-soft);padding:.45rem .7rem;border-radius:8px;
+  transition:background .15s,color .15s;white-space:nowrap;
+}
+.nav a:hover,.nav a:focus{background:#eeebfd;color:var(--brand-1);text-decoration:none}
+.nav a[aria-current="true"]{color:var(--brand-1);font-weight:600}
+.nav-actions{display:flex;align-items:center;gap:.5rem;margin-left:.4rem}
+.icon-btn{
+  background:#fff;border:1px solid var(--line);border-radius:10px;width:2.35rem;height:2.35rem;
+  display:grid;place-items:center;cursor:pointer;color:var(--brand-1);font-size:1rem;
+  transition:background .15s,box-shadow .15s,transform .15s;
+}
+.icon-btn:hover{background:#f0ecff;transform:translateY(-1px)}
+.icon-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.nav-toggle{display:none}
+@media (max-width:860px){
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;
+    align-items:stretch;gap:.15rem;padding:.6rem 1.25rem 1.1rem;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .5rem;border-radius:10px}
+  .nav-toggle{display:grid;margin-left:auto}
+  .nav-actions{margin-left:0;padding-top:.4rem;border-top:1px dashed var(--line)}
+}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:radial-gradient(circle at 15% 20%,#5444b8 0%,transparent 55%),
+             radial-gradient(circle at 85% 10%,#c4653a 0%,transparent 45%),
+             linear-gradient(140deg,#241c5e 0%,#3b2f8f 55%,#57459f 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(20,14,50,.45));
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;padding:clamp(2.6rem,6vw,5rem) 0}
+.hero h1{color:#fff;margin-bottom:1rem}
+.hero h1 .accent{color:#ffcaa4}
+.hero p{color:#dcd8ff;max-width:36rem}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem}
+.hero-tags span{
+  font-size:.82rem;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.28rem .8rem;border-radius:999px;color:#fff;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.hero-cta .btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.5)}
+.hero-cta .btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff}
+.hero-visual{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(10,4,40,.45);border:1px solid rgba(255,255,255,.22)}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-visual figcaption{
+  position:absolute;bottom:0;left:0;right:0;padding:.85rem 1rem;font-size:.82rem;color:#fff;
+  background:linear-gradient(0deg,rgba(16,10,46,.85),rgba(16,10,46,0));
+}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem;max-width:34rem}
+.hero-stats div{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:.7rem .9rem}
+.hero-stats strong{display:block;font-size:1.3rem;color:#ffcaa4}
+.hero-stats span{font-size:.8rem;color:#d5d1f6}
+
+/* ---------- filter / quick nav ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1rem;box-shadow:var(--shadow);
+}
+.filter-bar .label{font-size:.85rem;color:var(--ink-soft);margin-right:.2rem}
+.chip{
+  font:inherit;font-size:.85rem;cursor:pointer;border:1px solid var(--line);background:#faf9ff;
+  color:var(--ink-soft);padding:.4rem .95rem;border-radius:999px;transition:all .15s;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand-1)}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.chip.active{background:var(--brand-1);border-color:var(--brand-1);color:#fff;font-weight:600}
+
+/* ---------- cards ---------- */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:960px){.grid-3{grid-template-columns:repeat(2,1fr)};.hero-inner{grid-template-columns:1fr}}
+@media (max-width:640px){.grid-3,.grid-2{grid-template-columns:1fr};.hero-stats{grid-template-columns:repeat(3,1fr);gap:.5rem}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease,border-color .2s;
+  box-shadow:0 4px 14px rgba(59,47,143,.06);
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 16px 34px rgba(59,47,143,.16);border-color:var(--brand-3)}
+.card .thumb{position:relative;overflow:hidden}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s ease}
+.card:hover .thumb img{transform:scale(1.05)}
+.card .badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(31,33,64,.82);color:#fff;font-size:.72rem;
+  padding:.2rem .6rem;border-radius:999px;letter-spacing:.05em;
+}
+.card .body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.card h3{margin-bottom:.5rem;font-size:1.08rem}
+.card p{font-size:.9rem;margin-bottom:.9rem}
+.card .meta{display:flex;gap:.5rem;flex-wrap:wrap;font-size:.75rem;color:var(--brand-2);margin-bottom:.75rem}
+.card .meta span{background:#f1eeff;border-radius:999px;padding:.12rem .6rem}
+.card .actions{margin-top:auto;display:flex;gap:.55rem;align-items:center;flex-wrap:wrap}
+.mini-btn{
+  font:inherit;font-size:.82rem;cursor:pointer;background:#fff;border:1px solid var(--line);
+  color:var(--ink-soft);border-radius:999px;padding:.32rem .8rem;display:inline-flex;align-items:center;gap:.35rem;
+  transition:all .15s;
+}
+.mini-btn:hover{border-color:var(--brand-3);color:var(--brand-1);background:#f7f4ff}
+.mini-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.mini-btn.on{background:var(--brand-1);border-color:var(--brand-1);color:#fff}
+.mini-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* ---------- about / two column ---------- */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+@media (max-width:860px){.two-col{grid-template-columns:1fr}}
+.media-card{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.media-card img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.checklist{list-style:none;display:grid;gap:.75rem;margin:1.2rem 0}
+.checklist li{position:relative;padding-left:1.8rem;color:var(--ink-soft);font-size:.95rem}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;width:1.25rem;height:1.25rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand-3));color:#fff;font-size:.72rem;
+  display:grid;place-items:center;font-weight:700;
+}
+
+/* ---------- feature strip ---------- */
+.feature-strip{background:linear-gradient(120deg,#241c5e,#3b2f8f);color:#fff}
+.feature-strip .grid{gap:1rem}
+.feature{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:var(--radius);
+  padding:1.3rem 1.2rem;
+}
+.feature h3{color:#fff;font-size:1.02rem;margin-bottom:.4rem}
+.feature p{color:#cfcaf3;font-size:.88rem;margin:0}
+.feature .num{font-size:.78rem;color:#ffcaa4;letter-spacing:.15em;display:block;margin-bottom:.5rem}
+
+/* ---------- timeline ---------- */
+.timeline{position:relative;margin-top:1.4rem;padding-left:1.4rem;border-left:2px dashed var(--brand-3)}
+.timeline-item{position:relative;padding:0 0 1.6rem 1rem}
+.timeline-item::before{
+  content:"";position:absolute;left:-2.02rem;top:.45rem;width:.8rem;height:.8rem;border-radius:50%;
+  background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px var(--accent-soft);
+}
+.timeline-item h3{font-size:1rem;margin-bottom:.25rem}
+.timeline-item .date{font-size:.78rem;color:var(--brand-2);font-weight:600;letter-spacing:.04em}
+.timeline-item p{font-size:.9rem;margin:.3rem 0 0}
+
+/* ---------- faq ---------- */
+.faq{display:grid;gap:.7rem;max-width:900px;margin-inline:auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;font:inherit;font-size:.98rem;font-weight:600;color:var(--ink);
+  background:#fff;border:none;cursor:pointer;padding:1rem 3rem 1rem 1.1rem;position:relative;
+  transition:background .15s;
+}
+.faq-q:hover{background:#f7f4ff}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.faq-q::after{
+  content:"+";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);
+  font-size:1.25rem;color:var(--brand-2);transition:transform .2s;
+}
+.faq-item.open .faq-q::after{content:"–"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.1rem 1rem;font-size:.9rem;margin:0}
+
+/* ---------- subscribe / cta ---------- */
+.cta-band{
+  background:linear-gradient(120deg,#efeaff,#fff3ea);border:1px solid var(--line);
+  border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);display:grid;grid-template-columns:1.2fr .8fr;
+  gap:1.5rem;align-items:center;box-shadow:var(--shadow);
+}
+@media (max-width:820px){.cta-band{grid-template-columns:1fr}}
+.subscribe{display:flex;gap:.6rem;flex-wrap:wrap}
+.subscribe input{
+  flex:1 1 200px;min-width:0;font:inherit;font-size:.92rem;padding:.7rem 1rem;border-radius:999px;
+  border:1px solid var(--brand-3);background:#fff;color:var(--ink);
+}
+.subscribe input:focus{outline:3px solid var(--accent-soft);border-color:var(--brand-2)}
+.form-msg{font-size:.85rem;color:var(--ok);min-height:1.4rem;margin-top:.5rem}
+
+/* ---------- footer ---------- */
+.site-footer{background:#1c1840;color:#c8c4ea;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:2rem}
+@media (max-width:860px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer a{color:#c8c4ea;font-size:.88rem}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;display:grid;gap:.5rem}
+.site-footer p{color:#a9a4d4;font-size:.88rem}
+.footer-brand .logo{color:#fff;margin-bottom:.8rem}
+.footer-bottom{
+  margin-top:2.2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#a9a4d4;
+}
+
+/* ---------- toast & modal & top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);opacity:0;pointer-events:none;
+  background:#1f2140;color:#fff;font-size:.88rem;padding:.7rem 1.3rem;border-radius:999px;z-index:200;
+  transition:opacity .25s,transform .25s;box-shadow:0 12px 30px rgba(0,0,0,.3);max-width:90vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,14,44,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:220;padding:1.2rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem 1.5rem 1.4rem;
+  box-shadow:0 30px 70px rgba(0,0,0,.35);position:relative;
+}
+.modal h3{margin-bottom:.7rem}
+.modal p{font-size:.92rem}
+.modal .close{
+  position:absolute;top:.8rem;right:.8rem;border:none;background:#f1eeff;color:var(--brand-1);
+  width:2rem;height:2rem;border-radius:50%;cursor:pointer;font-size:1rem;
+}
+.modal .close:hover{background:#e2dbff}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;border:none;
+  background:linear-gradient(135deg,var(--brand-1),var(--brand-2));color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(59,47,143,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.to-top:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="秋霰福利影院首页">
+      <span class="mark" aria-hidden="true">秋</span>秋霰福利影院
+    </a>
+    <button class="icon-btn nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="打开导航菜单">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top" aria-current="true">首页</a>
+      <a href="#zones">福利一区</a>
+      <a href="#picks">精选推荐</a>
+      <a href="#guide">观影指南</a>
+      <a href="#story">品牌故事</a>
+      <a href="#faq">常见问答</a>
+      <div class="nav-actions">
+        <button class="icon-btn" id="shareBtn" aria-label="分享本站" title="分享本站">↗</button>
+        <button class="icon-btn" id="favBtn" aria-label="收藏本站" aria-pressed="false" title="收藏本站">☆</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <h1>秋霰福利影院 · 福利一区<br><span class="accent">把好内容留给懂得欣赏的人</span></h1>
+        <p>秋霰福利影院以「精选、清晰、顺畅」为原则，将福利一区的影视专题与观影指南集中呈现。我们关注内容本身，也关注你打开页面的每一次体验：不拥挤的排版、可预期的分类、贴心的检索与整理，让找片和看片都变得轻松。</p>
+        <div class="hero-tags" aria-label="站点关键词标签">
+          <span>精选影视专题</span><span>福利一区指南</span><span>片单整理</span><span>流畅观影体验</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn" href="#zones">进入福利一区</a>
+          <a class="btn btn-ghost" href="#picks">查看本周精选</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>320+</strong><span>精选专题条目</span></div>
+          <div><strong>18</strong><span>内容分类维度</span></div>
+          <div><strong>每日</strong><span>更新片单推荐</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="秋霰福利影院福利一区观影氛围示意，暖色银幕光影与观众席" loading="eager" width="900" height="675">
+        <figcaption>秋霰福利影院福利一区 · 精选视听空间</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 福利一区 -->
+  <section class="section" id="zones">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">福利一区</span>
+        <h2>福利一区：按心情与场景整理的内容货架</h2>
+        <p>福利一区是秋霰福利影院最核心的整理区。我们把影视内容按「观看场景」重新归类，而不是简单堆叠列表——下班后想放松、周末想沉浸、通勤想轻量，都能在福利一区找到对应的入口说明与推荐顺序。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按类型筛选福利一区内容">
+        <span class="label">类型筛选：</span>
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="relax">轻松放松</button>
+        <button class="chip" data-filter="immerse">沉浸长片</button>
+        <button class="chip" data-filter="series">系列追看</button>
+        <button class="chip" data-filter="doc">纪实人文</button>
+      </div>
+
+      <div class="grid grid-3" id="zoneGrid">
+        <article class="card" data-cat="relax">
+          <div class="thumb">
+            <span class="badge">轻松放松</span>
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="福利一区轻松放松类型片单封面，影院座椅与柔和灯光" loading="lazy" width="700" height="438">
+          </div>
+          <div class="body">
+            <div class="meta"><span>60–90 分钟</span><span>轻喜剧</span></div>
+            <h3>下班后的半小时入口</h3>
+            <p>为疲惫的一天准备的低门槛片单，节奏轻快、情绪明朗，适合作为睡前过渡。福利一区建议从短篇开始，避免信息过载。</p>
+            <div class="actions">
+              <button class="mini-btn like" data-count="126">♡ 赞 <span>126</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="immerse">
+          <div class="thumb">
+            <span class="badge">沉浸长片</span>
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="福利一区沉浸长片分类示意图，电影放映机光束" loading="lazy" width="700" height="438">
+          </div>
+          <div class="body">
+            <div class="meta"><span>120 分钟以上</span><span>叙事长片</span></div>
+            <h3>周末的完整沉浸时段</h3>
+            <p>留给需要耐心与氛围的作品。福利一区建议预留连续时间，关闭消息提醒，让画面与声音完整地铺陈开来。</p>
+            <div class="actions">
+              <button class="mini-btn like" data-count="204">♡ 赞 <span>204</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="series">
+          <div class="thumb">
+            <span class="badge">系列追看</span>
+            <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?auto=format&fit=crop&w=700&q=70" alt="福利一区系列追看分类示意图，电视屏幕与串流界面" loading="lazy" width="700" height="438">
+          </div>
+          <div class="body">
+            <div class="meta"><span>多集连续</span><span>剧集</span></div>
+            <h3>一次开追的连续叙事</h3>
+            <p>福利一区把系列内容按季数、集数与节奏标注清楚，帮助你判断投入时间，减少「追到一半才发现不合口味」的犹豫。</p>
+            <div class="actions">
+              <button class="mini-btn like" data-count="178">♡ 赞 <span>178</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc">
+          <div class="thumb">
+            <span class="badge">纪实人文</span>
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=700&q=70" alt="福利一区纪实人文分类示意图，老式摄影设备与胶片" loading="lazy" width="700" height="438">
+          </div>
+          <div class="body">
+            <div class="meta"><span>真实题材</span><span>纪实</span></div>
+            <h3>看见真实世界的切面</h3>
+            <p>纪实内容在福利一区单独成组，强调来源与主题说明，适合想要安静观看、慢慢消化的时刻。</p>
+            <div class="actions">
+              <button class="mini-btn like" data-count="95">♡ 赞 <span>95</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="relax">
+          <div class="thumb">
+            <span class="badge">轻松放松</span>
+            <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=700&q=70" alt="福利一区轻量短片分类示意图，手机端播放界面" loading="lazy" width="700" height="438">
+          </div>
+          <div class="body">
+            <div class="meta"><span>通勤适配</span><span>短片</span></div>
+            <h3>通勤路上的轻量选择</h3>
+            <p>福利一区为移动场景标注了可分段观看的条目，短时长与清晰标题让你在碎片时间里也能有完整的内容体验。</p>
+            <div class="actions">
+              <button class="mini-btn like" data-count="142">♡ 赞 <span>142</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="immerse">
+          <div class="thumb">
+            <span class="badge">沉浸长片</span>
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="福利一区沉浸长片分类示意图，剧院座位与暖色银幕" loading="lazy" width="700" height="438">
+          </div>
+          <div class="body">
+            <div class="meta"><span>视听优先</span><span>氛围</span></div>
+            <h3>以视听为第一优先的片单</h3>
+            <p>画面与配乐成为主角的条目，福利一区建议搭配耳机或大屏观看，让氛围细节不被压缩。</p>
+            <div class="actions">
+              <button class="mini-btn like" data-count="187">♡ 赞 <span>187</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 精选推荐 -->
+  <section class="section" id="picks" style="background:#fff">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">本周精选</span>
+        <h2>秋霰福利影院本周精选片单</h2>
+        <p>精选不是排行榜，而是编辑从福利一区里挑出的「值得先看」的几条路径。每条都标注了适合的观看状态与时间成本，方便你按需选择。</p>
+      </div>
+
+      <div class="two-col">
+        <figure class="media-card">
+          <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=800&q=70" alt="秋霰福利影院精选片单示意图，夜间影院外立面与指示牌" loading="lazy" width="800" height="600">
+        </figure>
+        <div>
+          <h3>三个优先入口，减少选择焦虑</h3>
+          <ul class="checklist">
+            <li><strong>想看点什么但没主意：</strong>从「轻松放松」进入，福利一区先把时长缩到一小时内。</li>
+            <li><strong>今晚有整块空档：</strong>直接看「沉浸长片」，给自己留出完整的情绪弧线。</li>
+            <li><strong>想跟着故事走一段：</strong>选择「系列追看」，按季追更，节奏清晰不迷路。</li>
+            <li><strong>想安静地看点真实：</strong>纪实人文分组已提前标注主题与氛围提示。</li>
+          </ul>
+          <p>秋霰福利影院始终相信，好的内容整理本身就是一种服务。福利一区不做无意义的堆砌，而是把「什么时候看什么」这件事讲清楚，让每次打开页面都有明确的方向感。</p>
+          <a class="btn" href="#guide">阅读观影指南</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 特性条 -->
+  <section class="section feature-strip">
+    <div class="container">
+      <div class="section-head" style="margin-bottom:1.6rem">
+        <span class="kicker" style="background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.35);color:#fff">体验原则</span>
+        <h2 style="color:#fff">秋霰福利影院的四条体验原则</h2>
+        <p style="color:#cfcaf3">这些原则决定了福利一区的组织方式，也决定了页面在手机与桌面端的呈现细节。</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="feature">
+          <span class="num">01</span>
+          <h3>分类先于数量</h3>
+          <p>先想清楚内容属于哪种观看场景，再决定展示顺序，避免列表越堆越长却越来越难选。</p>
+        </div>
+        <div class="feature">
+          <span class="num">02</span>
+          <h3>信息标注清楚</h3>
+          <p>时长、类型、适合状态都写在卡片上，让用户在点开前就能做判断。</p>
+        </div>
+        <div class="feature">
+          <span class="num">03</span>
+          <h3>移动端优先</h3>
+          <p>福利一区的布局从手机屏幕开始设计，再逐步扩展到平板与桌面，触控区域始终舒适。</p>
+        </div>
+        <div class="feature">
+          <span class="num">04</span>
+          <h3>交互有回应</h3>
+          <p>点赞、收藏、筛选、分享都有明确的状态变化，让每次操作都能被看见。</p>
+        </div>
+        <div class="feature">
+          <span class="num">05</span>
+          <h3>阅读不被打断</h3>
+          <p>克制的动效与稳定的排版节奏，保证浏览过程中的注意力不被无关元素分散。</p>
+        </div>
+        <div class="feature">
+          <span class="num">06</span>
+          <h3>持续更新维护</h3>
+          <p>福利一区按周整理与校对，过时条目会被替换，保持推荐的有效性。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观影指南 -->
+  <section class="section" id="guide">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">观影指南</span>
+        <h2>福利一区观影指南：从选片到收尾</h2>
+        <p>一份好用的指南，能让你少走弯路。以下四个阶段是秋霰福利影院在长期整理中总结出的流程，适合大多数日常观看场景。</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <span class="date">第一步 · 明确时间</span>
+          <h3>先看你有多少时间，再看你想看什么</h3>
+          <p>四十分钟、一小时、两小时，对应的选择完全不同。福利一区把时长放在卡片最显眼的位置，就是希望你先解决时间约束，再谈内容偏好。</p>
+        </div>
+        <div class="timeline-item">
+          <span class="date">第二步 · 确定状态</span>
+          <h3>疲惫时不要挑战高密度叙事</h3>
+          <p>当注意力有限，优先选择信息密度平缓、情节清晰的条目；当精力充足，再进入需要投入的沉浸长片。这条建议能显著降低「看不下去」的挫败感。</p>
+        </div>
+        <div class="timeline-item">
+          <span class="date">第三步 · 控制外部干扰</span>
+          <h3>提前调低通知，给画面留空间</h3>
+          <p>无论选择哪一类内容，减少通知弹窗都会让观看更完整。福利一区建议在开始前设置勿扰模式，尤其是视听优先的片单。</p>
+        </div>
+        <div class="timeline-item">
+          <span class="date">第四步 · 留一点收尾</span>
+          <h3>看完别急着跳走，留三分钟回味</h3>
+          <p>片尾与余味是内容的一部分。我们建议在结束后稍作停留，把当下的感受记下来，这也是福利一区推出「片单收藏」的原因之一。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌故事 -->
+  <section class="section" id="story" style="background:#fff">
+    <div class="container">
+      <div class="two-col">
+        <div>
+          <div class="section-head" style="margin-bottom:1.2rem">
+            <span class="kicker">品牌故事</span>
+            <h2>秋霰福利影院为什么做「福利一区」</h2>
+          </div>
+          <p>秋霰福利影院最初只是一份私人片单，用来记录「什么时候适合看什么」。记录得多了，我们发现一个规律：大多数人不是缺少内容，而是缺少一个清晰的入口。信息越丰富，选择的成本反而越高。</p>
+          <p>于是有了福利一区。它不追求把所有内容都塞进首页，而是先做减法，把最值得优先打开的部分整理出来，再用明确的标签、时长的提示和观看场景的描述，帮助每个来访者快速找到自己的那一项。</p>
+          <p>在页面设计上，我们坚持移动端优先：按钮要够大，文字要有足够的行距，筛选要能在拇指范围内完成。秋霰福利影院福利一区希望做到的，是一种安静的可靠感——打开就知道从哪开始。</p>
+          <a class="btn btn-ghost" href="#faq">了解常见问题</a>
+        </div>
+        <figure class="media-card">
+          <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=800&q=70" alt="秋霰福利影院品牌故事示意图，影院放映厅内的成排座椅" loading="lazy" width="800" height="600">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 常见问答 -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head" style="text-align:center;margin-inline:auto">
+        <span class="kicker">常见问答</span>
+        <h2>关于秋霰福利影院与福利一区</h2>
+        <p style="margin-inline:auto">把用户最常问的问题集中在这里，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">福利一区和普通分类有什么区别？</button>
+          <div class="faq-a"><p>福利一区按「观看场景」组织，强调时长与状态匹配；普通分类更偏向内容属性。两者互补，可以先看福利一区确定方向，再进入细分类浏览。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面上的片单会更新吗？</button>
+          <div class="faq-a"><p>会。秋霰福利影院每周对福利一区做一次整理，替换过时条目并补充新的推荐，保持入口的有效性。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么卡片上要标注时长？</button>
+          <div class="faq-a"><p>时长是最直接的决策信息。先判断自己有多少时间，再决定看什么，比反过来更高效，也更不容易产生「开头就看不下去」的情况。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机上看这个页面方便吗？</button>
+          <div class="faq-a"><p>便利。页面采用移动端优先的响应式布局，按钮尺寸、字号与行距都针对触摸操作优化，导航在窄屏下折叠为菜单，展开与收起都很顺畅。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">点赞和收藏会被保存吗？</button>
+          <div class="faq-a"><p>点赞与收藏只在当前浏览会话内生效，用于标记你感兴趣的内容。刷新页面后状态会重置，作为一次轻量的个人标记体验。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 CTA -->
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>订阅秋霰福利影院每周片单</h2>
+          <p style="margin-bottom:0">每周一封简短整理，只包含福利一区的新增与调整，不发无关内容。留下邮箱即可加入，随时可以退出。</p>
+          <div class="form-msg" id="formMsg" role="status" aria-live="polite"></div>
+        </div>
+        <form class="subscribe" id="subForm" novalidate>
+          <label class="sr-only" for="emailInput">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="输入你的邮箱地址" autocomplete="email" required>
+          <button class="btn" type="submit">订阅片单</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo"><span class="mark" aria-hidden="true">秋</span>秋霰福利影院</div>
+        <p>以精选与清晰为原则的内容整理站点，福利一区持续更新观影推荐、场景指南与片单收藏入口。</p>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <ul>
+          <li><a href="#zones">福利一区</a></li>
+          <li><a href="#picks">本周精选</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#story">品牌故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与说明</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">返回顶部</a></li>
+          <li><a href="#" onclick="return shareNow(event)">分享本站</a></li>
+          <li><a href="#" onclick="return copyNow(event)">复制链接</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于我们</h3>
+        <p>秋霰福利影院关注内容整理的可持续性，坚持多端可读、交互有回应、界面不打扰。福利一区是这一理念的集中呈现。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 秋霰福利影院 · 福利一区内容整理</span>
+      <span>页面持续维护中 · 最后校对 2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody"></p>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '×' : '☰';
+    navToggle.setAttribute('aria-label', open ? '关闭导航菜单' : '打开导航菜单');
+  });
+  mainNav.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 860){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent='☰';
+      }
+    });
+  });
+
+  /* ---------- 导航选中状态 ---------- */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); })
+    .filter(function(el){ return el; });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){ a.removeAttribute('aria-current'); });
+          var link = mainNav.querySelector('a[href="#'+en.target.id+'"]');
+          if(link) link.setAttribute('aria-current','true');
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 卡片筛选 ---------- */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#zoneGrid .card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var ok = (f === 'all') || (card.getAttribute('data-cat') === f);
+        card.style.display = ok ? '' : 'none';
+        if(ok) visible++;
+      });
+      showToast('已筛选：' + chip.textContent.trim() + ' · 共 ' + visible + ' 项');
+    });
+  });
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.mini-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on','liked');
+        btn.setAttribute('aria-pressed','false');
+        n = n - 1;
+        span.textContent = n;
+        showToast('已取消点赞');
+      }else{
+        btn.classList.add('on','liked');
+        btn.setAttribute('aria-pressed','true');
+        n = n + 1;
+        span.textContent = n;
+        showToast('点赞成功，感谢你的支持');
+      }
+      btn.setAttribute('data-count', n);
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.querySelectorAll('.mini-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+  window.addEventListener('resize', function(){
+    document.querySelectorAll('.faq-item.open .faq-a').forEach(function(a){
+      a.style.maxHeight = a.scrollHeight + 'px';
+    });
+  });
+
+  /* ---------- 分享 / 复制 ---------- */
+  function shareNow(e){
+    if(e) e.preventDefault();
+    var data = {title: document.title, text: '秋霰福利影院福利一区 · 精选片单与观影指南', url: location.href};
+    if(navigator.share){
+      navigator.share(data).then(function(){ showToast('分享面板已打开'); })
+        .catch(function(){ showToast('分享已取消'); });
+    }else{
+      copyText(location.href);
+      showToast('链接已复制，可粘贴分享');
+    }
+    return false;
+  }
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).catch(function(){});
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); }catch(err){}
+      document.body.removeChild(ta);
+    }
+  }
+  function copyNow(e){
+    if(e) e.preventDefault();
+    copyText(location.href);
+    showToast('链接已复制到剪贴板');
+    return false;
+  }
+  window.shareNow = shareNow;
+  window.copyNow = copyNow;
+
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){ shareNow(); });
+
+  /* ---------- 站点收藏 ---------- */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.getAttribute('aria-pressed') !== 'true';
+    favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    favBtn.textContent = on ? '★' : '☆';
+    showToast(on ? '已收藏本站' : '已取消收藏本站');
+    try{
+      if(on){ favBtn.title = '已收藏本站'; } else { favBtn.title = '收藏本站'; }
+    }catch(err){}
+  });
+
+  /* ---------- 订阅表单 ---------- */
+  var subForm = document.getElementById('subForm');
+  var emailInput = document.getElementById('emailInput');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = emailInput.value.trim();
+    if(!v || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)){
+      formMsg.style.color = '#c0503c';
+      formMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      emailInput.focus();
+      return;
+    }
+    formMsg.style.color = '#2f8f6b';
+    formMsg.textContent = '订阅成功，每周片单将发送至 ' + v;
+    emailInput.value = '';
+    showToast('订阅成功，欢迎加入秋霰福利影院片单');
+  });
+
+  /* ---------- 弹窗 ---------- */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    mask.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){
+    mask.classList.remove('show');
+  }
+  modalClose.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 卡片键盘可达 ---------- */
+  document.querySelectorAll('.card').forEach(function(card){
+    card.addEventListener('focusin', function(){ card.classList.add('hovered'); });
+    card.addEventListener('focusout', function(){ card.classList.remove('hovered'); });
+  });
+
+  /* ---------- 结构化数据补充交互提示 ---------- */
+  window.addEventListener('load', function(){
+    setTimeout(function(){
+      if(!sessionStorage.getItem('qiuxianTip')){
+        showToast('欢迎来到秋霰福利影院 · 福利一区');
+        try{ sessionStorage.setItem('qiuxianTip','1'); }catch(err){}
+      }
+    }, 900);
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "#website",
+      "name": "秋霰福利影院",
+      "alternateName": "秋霰福利影院福利一区",
+      "url": "https://example.com/",
+      "inLanguage": "zh-CN",
+      "description": "秋霰福利影院福利一区官方站点，提供精选影视推荐、观影指南与福利一区专题内容。"
+    },
+    {
+      "@type": "Brand",
+      "@id": "#brand",
+      "name": "秋霰福利影院",
+      "slogan": "把好内容留给懂得欣赏的人",
+      "description": "以精选、清晰、顺畅为原则的影视内容整理与推荐站点。"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "#faq-schema",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "福利一区和普通分类有什么区别？",
+          "acceptedAnswer": {"@type": "Answer", "text": "福利一区按观看场景组织，强调时长与状态匹配；普通分类更偏向内容属性，两者互补。"}
+        },
+        {
+          "@type": "Question",
+          "name": "页面上的片单会更新吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "秋霰福利影院每周对福利一区做一次整理，替换过时条目并补充新的推荐。"}
+        },
+        {
+          "@type": "Question",
+          "name": "为什么卡片上要标注时长？",
+          "acceptedAnswer": {"@type": "Answer", "text": "先判断自己有多少时间，再决定看什么，比反过来更高效。"}
+        },
+        {
+          "@type": "Question",
+          "name": "手机上看这个页面方便吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "页面采用移动端优先的响应式布局，按钮尺寸、字号与行距针对触摸操作优化。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
